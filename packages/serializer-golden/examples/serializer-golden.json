@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "id": "docling-pipe-table-01",
+    "table": {
+      "columns": 2,
+      "headers": [
+        "Syntax",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "a | b",
+          "Bitwise OR; fallback (x, y)!"
+        ],
+        [
+          "p && q",
+          "Logical AND: short-circuit."
+        ]
+      ]
+    }
+  },
+  "rules": {
+    "markdownDialect": "gfm-pipe-escaped",
+    "textPipeRule": "preserve-literal",
+    "ruleStatus": "proposed"
+  },
+  "goldens": {
+    "text": "Syntax | Meaning\na | b | Bitwise OR; fallback (x, y)!\np && q | Logical AND: short-circuit.",
+    "markdown": "| Syntax | Meaning |\n| --- | --- |\n| a \\| b | Bitwise OR; fallback (x, y)! |\n| p && q | Logical AND: short-circuit. |"
+  },
+  "outputs": {
+    "text": "Syntax | Meaning\na | b | Bitwise OR; fallback (x, y)!\np && q | Logical AND: short-circuit.",
+    "markdown": "| Syntax | Meaning |\n| --- | --- |\n| a \\| b | Bitwise OR; fallback (x, y)! |\n| p && q | Logical AND: short-circuit. |"
+  }
+}

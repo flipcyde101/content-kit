@@ -1,0 +1,22 @@
+{
+  "name": "content-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local CLI tools for launches, video and docs: launch videos, clip prep, launch planning, image search, proof cards and document checks.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "content-kit": "./bin/content-kit.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w pixgrep",
+    "test": "npm test --workspaces --if-present",
+    "list": "node bin/content-kit.mjs --list"
+  }
+}

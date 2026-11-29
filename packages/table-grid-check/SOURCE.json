@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "command": "table-grid-check",
+  "sourceCommit": "caea965d2a05fe38bf7a8bbda55a8285f415979b",
+  "sourceTree": "4229dbab5c0a1ff1d9b84749e78ec57bd55f306f",
+  "expectedExampleStatus": "pass",
+  "blobs": [
+    {
+      "path": ".gitattributes",
+      "oid": "6313b56c57848efce05faa7aa7e901ccfc2886ea"
+    },
+    {
+      "path": ".gitignore",
+      "oid": "27fcb44c3e17b01e89b3c06f5f677d7cfb4b0b4c"
+    },
+    {
+      "path": "cli.mjs",
+      "oid": "693c2015e51dfc6dd0690194e1c87403ac20bfb4"
+    },
+    {
+      "path": "src/contract.mjs",
+      "oid": "b358cf78d0c6a951356ef11de623ffd840c908fa"
+    },
+    {
+      "path": "src/tools/table-grid-check.mjs",
+      "oid": "63ac42b1777dc47f6446f576e9cb7fbf7be73b29"
+    },
+    {
+      "path": "test/table-grid-check.test.mjs",
+      "oid": "7cbd13a3d37cf374b0b58437e44506ab108c5b01"
+    },
+    {
+      "path": "examples/table-grid-check.json",
+      "oid": "3804183e9ad8e6479c705ef4717a476cb9126fc9"
+    }
+  ]
+}

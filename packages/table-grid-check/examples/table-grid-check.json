@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "tableId": "tbl-merged-sparse-control",
+  "expectedGrid": {
+    "rows": 3,
+    "cols": 3,
+    "allowSparse": true,
+    "emptySlots": [
+      { "row": 2, "col": 2 }
+    ]
+  },
+  "observedGrid": {
+    "rows": 3,
+    "cols": 3
+  },
+  "cells": [
+    {
+      "id": "hdr-merged",
+      "row": 0,
+      "col": 0,
+      "rowSpan": 1,
+      "colSpan": 2,
+      "provenance": "doc.tables[0].cells[0]"
+    },
+    {
+      "id": "hdr-right",
+      "row": 0,
+      "col": 2,
+      "rowSpan": 1,
+      "colSpan": 1,
+      "provenance": "doc.tables[0].cells[1]"
+    },
+    {
+      "id": "stub-merged",
+      "row": 1,
+      "col": 0,
+      "rowSpan": 2,
+      "colSpan": 1,
+      "provenance": "doc.tables[0].cells[2]"
+    },
+    {
+      "id": "body-r1c1",
+      "row": 1,
+      "col": 1,
+      "rowSpan": 1,
+      "colSpan": 1,
+      "provenance": "doc.tables[0].cells[3]"
+    },
+    {
+      "id": "body-r1c2",
+      "row": 1,
+      "col": 2,
+      "rowSpan": 1,
+      "colSpan": 1,
+      "provenance": "doc.tables[0].cells[4]"
+    },
+    {
+      "id": "body-r2c1",
+      "row": 2,
+      "col": 1,
+      "rowSpan": 1,
+      "colSpan": 1,
+      "provenance": "doc.tables[0].cells[5]"
+    }
+  ]
+}

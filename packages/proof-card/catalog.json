@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "proof-card",
+      "name": "Proof Card",
+      "lane": "G1",
+      "type": "general",
+      "input": "{artifact:{label,sha256},checks:[{name,status,evidenceDigest?,artifactSha256?}]}",
+      "output": "Summarize pass, fail and unverified checks tied to one artifact. Produce stable plain text and optional escaped standalone HTML string.",
+      "accept": "Wrong or absent evidence digest yields unverified. HTML metacharacters appear as text."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "quote-pack",
+      "name": "Quote Pack",
+      "lane": "G3",
+      "type": "general",
+      "input": "{sources:[{id,version,sections:[{id,text}]}],quotes:[{source,version,section,text}]}",
+      "output": "Validate exact quotations against named source revisions and sections and emit short traceable citations.",
+      "accept": "A quote missing from the newer source is flagged instead of silently reattached."
+    }
+  ]
+}

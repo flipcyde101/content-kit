@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "id": "retention-spec",
+      "version": "2026-01",
+      "sections": [
+        { "id": "audit-logs", "text": "Audit logs are retained for 90 days in cold storage." }
+      ]
+    },
+    {
+      "id": "retention-spec",
+      "version": "2026-11",
+      "sections": [
+        { "id": "audit-logs", "text": "Audit logs are retained for 30 days in local encrypted storage." }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "source": "retention-spec",
+      "version": "2026-11",
+      "section": "audit-logs",
+      "text": "retained for 30 days in local encrypted storage"
+    },
+    {
+      "source": "retention-spec",
+      "version": "2026-11",
+      "section": "audit-logs",
+      "text": "retained for 90 days"
+    }
+  ]
+}

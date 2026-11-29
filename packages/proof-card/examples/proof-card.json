@@ -1,0 +1,24 @@
+{
+  "artifact": {
+    "label": "dist/dev-toolkit-bundle.tgz",
+    "sha256": "3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a"
+  },
+  "checks": [
+    {
+      "name": "unit-tests",
+      "status": "pass",
+      "evidenceDigest": "1111111111111111111111111111111111111111111111111111111111111111",
+      "artifactSha256": "3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a"
+    },
+    {
+      "name": "smoke-cli",
+      "status": "pass",
+      "evidenceDigest": "2222222222222222222222222222222222222222222222222222222222222222",
+      "artifactSha256": "3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a"
+    },
+    {
+      "name": "checksum-audit",
+      "status": "pass"
+    }
+  ]
+}

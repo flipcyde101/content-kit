@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "contributorName": "Sam Example",
+  "entries": [
+    {
+      "repo": "example-org/slug-tools",
+      "prNumber": 42,
+      "pinnedCommit": "1a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d",
+      "link": "https://github.com/example-org/slug-tools/pull/42",
+      "testScope": "Unit tests for slugify covering trailing punctuation and unicode titles.",
+      "role": { "name": "author", "detail": "Wrote the fix and the regression tests." },
+      "before": "Titles ending in punctuation produced a slug with a trailing dash.",
+      "after": "Trailing dashes are trimmed and existing slug output is unchanged.",
+      "mergeState": "merged",
+      "mergeCommit": "9f8e7d6c5b4a39281706f5e4d3c2b1a098765432",
+      "verification": {
+        "status": "verified",
+        "independent": true,
+        "receiptId": "receipt-synthetic-0042",
+        "receiptSha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "verifiedCommit": "1a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d"
+      }
+    },
+    {
+      "repo": "example-org/config-loader",
+      "prNumber": 7,
+      "pinnedCommit": "aa11bb22cc33dd44ee55ff66aa11bb22cc33dd44",
+      "link": "https://github.com/example-org/config-loader/pull/7",
+      "testScope": "Config validation unit tests for retry counts.",
+      "role": { "name": "author" },
+      "before": "A negative retry count was accepted silently.",
+      "after": "A negative retry count is rejected with a clear error and zero stays valid.",
+      "mergeState": "open",
+      "verification": {
+        "status": "verified",
+        "independent": true,
+        "receiptId": "receipt-synthetic-0007",
+        "receiptSha256": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210",
+        "verifiedCommit": "aa11bb22cc33dd44ee55ff66aa11bb22cc33dd44"
+      }
+    }
+  ]
+}

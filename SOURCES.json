@@ -1,0 +1,53 @@
+[
+  {
+    "tool": "clip-prep",
+    "repo": "https://github.com/flipcyde101/clip-prep",
+    "commit": "3b00164e72c5bbc34fd76cf49a73c899a1dc4149"
+  },
+  {
+    "tool": "document-reading-order",
+    "repo": "https://github.com/flipcyde101/document-reading-order",
+    "commit": "be50745b98881ceec02e1c39b6ac2037f56f3448"
+  },
+  {
+    "tool": "launchops",
+    "repo": "https://github.com/flipcyde101/launchops",
+    "commit": "977759fda54879a5938b9f5476f028964398c602",
+    "branch": "work/factory-claim-manifest-20261128"
+  },
+  {
+    "tool": "pixgrep",
+    "repo": "https://github.com/flipcyde101/pixgrep",
+    "commit": "286a1c72b706e46e253b6e1e8d596c814385f434"
+  },
+  {
+    "tool": "portfolio-proof-export",
+    "repo": "https://github.com/flipcyde101/portfolio-proof-export",
+    "commit": "6d68f5c3d750d2ad67ad501752da0382859ad5f4"
+  },
+  {
+    "tool": "proof-card",
+    "repo": "https://github.com/flipcyde101/proof-card",
+    "commit": "bd03e71023b9239aa0d7a115da02542815702a89"
+  },
+  {
+    "tool": "quote-pack",
+    "repo": "https://github.com/flipcyde101/quote-pack",
+    "commit": "125757a31719b62f0888e7914b64fa812dc7ad94"
+  },
+  {
+    "tool": "serializer-golden",
+    "repo": "https://github.com/flipcyde101/serializer-golden",
+    "commit": "cee7f2dca48795819ee22113465b8f98848de414"
+  },
+  {
+    "tool": "table-grid-check",
+    "repo": "https://github.com/flipcyde101/table-grid-check",
+    "commit": "3899f0eb5e908a2b3c95d07aa7710b95240048f8"
+  },
+  {
+    "tool": "vhsbox",
+    "repo": "https://github.com/flipcyde101/vhsbox",
+    "commit": "57db4acb9e3d9d004e810c37a5e64e835c672dc4"
+  }
+]

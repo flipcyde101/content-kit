@@ -1,0 +1,36 @@
+{
+  "name": "vhsbox",
+  "version": "0.1.0",
+  "description": "Deterministic 15-second launch video builder and MP4 spec verifier using FFmpeg and Node 24.",
+  "type": "module",
+  "bin": {
+    "vhsbox": "./bin/vhsbox.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "keywords": [
+    "ffmpeg",
+    "ffprobe",
+    "video",
+    "launch-video",
+    "cli",
+    "mp4",
+    "h264",
+    "qa"
+  ],
+  "license": "MIT",
+  "private": true
+}

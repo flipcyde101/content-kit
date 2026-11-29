@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "documentId": "doc-2x2-reading-order-control",
+  "intendedOrder": [
+    "cell-r0c0",
+    "cell-r0c1",
+    "cell-r1c0",
+    "cell-r1c1"
+  ],
+  "grid": {
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      ["cell-r0c0", "cell-r0c1"],
+      ["cell-r1c0", "cell-r1c1"]
+    ]
+  },
+  "stages": {
+    "layout": [
+      "cell-r0c0",
+      "cell-r0c1",
+      "cell-r1c0",
+      "cell-r1c1"
+    ],
+    "serializer": [
+      "cell-r0c0",
+      "cell-r0c1",
+      "cell-r1c0",
+      "cell-r1c1"
+    ],
+    "chunker": {
+      "chunks": [
+        ["cell-r0c0", "cell-r0c1"],
+        ["cell-r1c0", "cell-r1c1"]
+      ]
+    }
+  }
+}
