@@ -89,7 +89,7 @@ class ClipPrepTests(unittest.TestCase):
 
     def test_encode_failure_leaves_no_partial_output_and_success_publishes(self):
         with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
+            root = Path(tmp).resolve()  # the tool resolves the output folder; match it on 8.3 temp paths
             input_path = root / "sample.mp4"
             input_path.touch()
             output = root / "rendered.mp4"
